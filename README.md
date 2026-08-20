@@ -1,1 +1,1 @@
-# genius-tech-corporations-componay
+# Genius Tech Corporations
